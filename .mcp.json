@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "doctor-email-list": {
+      "type": "http",
+      "url": "https://doctor-email-list.com/api/mcp"
+    }
+  }
+}

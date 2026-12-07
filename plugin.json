@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "doctor-email-list",
+  "version": "1.0.0",
+  "description": "Query US CMS Medicare clinician counts across 56 specialties and 50 states, 353 NUCC healthcare provider taxonomy codes, hospital email-domain format benchmarks, and the live federal NPPES NPI Registry.",
+  "author": {
+    "name": "Ryan Doyle",
+    "email": "hello@doctor-email-list.com",
+    "url": "https://doctor-email-list.com"
+  },
+  "homepage": "https://doctor-email-list.com/mcp",
+  "repository": "https://github.com/rdoyle99/doctor-email-list-mcp",
+  "license": "MIT",
+  "keywords": [
+    "healthcare",
+    "npi",
+    "nucc",
+    "taxonomy",
+    "cms",
+    "medicare",
+    "physicians",
+    "mcp"
+  ]
+}
